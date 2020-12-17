@@ -1,5 +1,3 @@
-# 🎉 AntV 图可视分析解决方案，来啦～
-
 相信大多数小伙伴们都是带着疑问进来的：什么是 AntV ？什么是图可视分析？什么是解决方案？解决方案都有啥？为什么要写它？哈哈哈，小伙伴们稍安勿躁，此篇文章就是来回答这些问题的～<br />
 <br />**什么是 AntV？**AntV 是蚂蚁集团全新一代数据可视化解决方案。数据可视化呢，就是数据通过某种技术手段，直观展示在人们眼前。这种技术就是可视化技术，对于常规的统计数据，我们有 AntV 的 G2/G2Plot，把它们转化为折柱饼图展示（图左）；对于地理位置信息，我们有 AntV 的 L7，将它们展示在地图上（图中）；对于关系数据呢，我们有 AntV 的 G6，将它们展示在画布上（图右）<br />![image.png](https://cdn.nlark.com/yuque/0/2020/png/160133/1605962618024-1a1cf1cb-f00c-4def-bbf1-ae704ea8171e.png#align=left&display=inline&height=471&margin=%5Bobject%20Object%5D&name=image.png&originHeight=942&originWidth=2610&size=1160939&status=done&style=none&width=1305)<br />
 <br />
